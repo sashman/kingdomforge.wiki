@@ -14,7 +14,7 @@ _The current `nodejs` branch is a mixture of two engines in conflict. The native
 
 * Expand settlement generation.
 
-_Implement a more detailed terrain generation in the terrain_generator module. Use the output to render individual houses._
+_Implement a more detailed terrain generation in the [terrain_generator](https://github.com/sashman/terrain_generator) module. Use the output to render individual houses._
 
 
 ##Long term goals
