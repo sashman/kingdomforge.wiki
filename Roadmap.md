@@ -12,6 +12,10 @@ _The current map generator is able to produce more tile types than the client si
 
 _The current `nodejs` branch is a mixture of two engines in conflict. The native Akihabara game engine and a networking engine taken from an online example. This involves reformatting data structures in the engine code, copying client side code to server side that is needed to be shared (i.e.: map instance), and finally using the network messages to render a client side remote player._
 
+* Expand settlement generation.
+
+_Implement a more detailed terrain generation in the terrain_generator module. Use the output to render individual houses._
+
 
 ##Long term goals
 
