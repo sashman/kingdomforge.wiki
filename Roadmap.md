@@ -26,7 +26,7 @@ _Essentially the server side component that will keep track of the world._
 
 ##Long term goals
 
-These features are planned for the game in the distant future and are likely to be dissolved into multiple short term goals.
+These features are planned for the game in the distant future and are likely to be dissolved into multiple short term goals. It should also be noted that these goals are purely theoretical.
 
 ###Foregrounding and backgrounding architecture
 
@@ -37,3 +37,11 @@ What if we can describe the process mathematically, as in when the tree falls, i
 While we are close enough to see the tree, we can have the state update regularly, for example every frame. This can be regarded as having the tree object **foregrounded**. And if we are too far to observe it, we can give up on the regular updating and calculating of the state, regarding the tree as being **backgrounded**. To switch the tree from backgrounded to foregrounded, we can apply the function to get the current state and keep on updating it from that point on. The backgrounding of the tree can be a trivial task of stopping the regular updates, however need to be very careful with this in more complicated cases.
 
 To expand this idea, the backgrounded functions can be applied in a hierarchy to describe a richer environment, building up from the most detailed (and simple) objects to more global states. So building up on the tree example, we can have a description of a woodcutter's task to cut the tree down. The wood cutter would have to leave the house, walk to the tree, chop it down, wait for the tree to fall (described by the above example), strip the branches and leaves, drag the log back to the house. Using this, we can determine how long it takes for a tree to be cut down, and given a time for a tree to mature and a set of functions for the woodcutter to plant one, an even more high level state can be described: what the population of surrounding trees is, along with number of logs the woodcutter has.
+
+###NPC Natural language interaction
+
+It is most natural for the human controller players to interact using natural speech. This leads to a very flexible way of interaction. If this can be applied to NPC interaction replace hardcoded dialog options, this can lead to a very intricate way to extract information out of NPC as well as giving the NPC a more natural, more human player-like look.
+
+...
+
+
