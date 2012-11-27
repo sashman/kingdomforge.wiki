@@ -30,7 +30,7 @@ These features are planned for the game in the distant future and are likely to 
 
 ###Foregrounding and backgrounding architecture
 
-The concept of backgrounding can be explained with an example: if a tree falls in a forest without anyone to observe it falling, does it really fall? Say we observe it at two points, first when the tree is just about to start falling and then when it has finished. If we observe it in these two states, has it really when through every single state on the way down?
+The concept of backgrounding can be explained with an example: if a tree falls in a forest without anyone to observe it falling, does it really fall? Say we observe it at two points, first when the tree is just about to start falling and then when it has finished. If we observe it in these two states, has it really went through every single state on the way down?
 
 What if we can describe the process mathematically, as in when the tree falls, its decreases from 90 to 0 with relation to the ground. So the angle can be described as a function of time, hence given a certain time, we can extract the angle of the tree at that time, and therefore the state of the tree at that time.
 
