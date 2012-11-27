@@ -6,7 +6,7 @@ These are features that are being worked on either right now, or are planned to 
 
 * Map assets.
 
-_The current map generator is able to produce more tile types than the client side is able to render. This would involve creating more terrain sprites._
+_The current map generator is able to produce more tile types than the client side is able to render. This would involve creating more terrain sprites and editing the output of the [terrain_generator](https://github.com/sashman/terrain_generator)._
 
 * 2-player networking.
 
@@ -51,5 +51,4 @@ It should be possible to set up a separate mini-world populated by one such NPC,
 ###NPC combat training
 
 To break up the monotonous scripted combat, the NPC fighters can be trained up using genetic programming.
-
 
