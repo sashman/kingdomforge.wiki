@@ -46,4 +46,10 @@ If the player's interaction with NPCs will require chat messages, the game scree
 
 The mechanism of parsing out the information the player is trying to communicate to the NPC will have to be done with the aid of a chat bot. The incoming message must be parsed into given data and must generate a response. The held messages must also be parsed for context.
 
+It should be possible to set up a separate mini-world populated by one such NPC, where testing can take place.
+
+###NPC combat training
+
+To break up the monotonous scripted combat, the NPC fighters can be trained up using genetic programming.
+
 
