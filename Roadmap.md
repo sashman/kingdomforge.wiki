@@ -20,7 +20,20 @@ _As the character moves, the actual sprite should stay in place (or have a bit o
 
 _Implement a more detailed terrain generation in the [terrain_generator](https://github.com/sashman/terrain_generator) module. Use the output to render individual houses._
 
+* Plan back end "world server".
+
+_Essentially the server side component that will keep track of the world._
 
 ##Long term goals
 
 These features are planned for the game in the distant future and are likely to be dissolved into multiple short term goals.
+
+###Foregrounding and backgrounding architecture
+
+The concept of backgrounding can be explained with an example: if a tree falls in a forest without anyone to observe it falling, does it really fall? Say we observe it at two points, first when the tree is just about to start falling and then when it has finished. If we observe it in these two states, has it really when through every single state on the way down?
+
+What if we can describe the process mathematically, as in when the tree falls, its decreases from 90 to 0 with relation to the ground. So the angle can be described as a function of time, hence given a certain time, we can extract the angle of the tree at that time, and therefore the state of the tree at that time.
+
+While we are close enough to see the tree, we can have the state update regularly, for example every frame. This can be regarded as having the tree object **foregrounded**. And if we are too far to observe it, we can give up on the regular updating and calculating of the state, regarding the tree as being **backgrounded**. To switch the tree from backgrounded to foregrounded, we can apply the function to get the current state and keep on updating it from that point on. The backgrounding of the tree can be a trivial task of stopping the regular updates, however need to be very careful with this in more complicated cases.
+
+TO expand this idea, the backgrounded functions can be applied in a hierarchy to describe a richer environment, building up from the most detailed (and simple) objects to more global states. So building up on the tree example, we can have a description of a woodcutter's task to cut the tree down. The wood cutter would have to leave the house, walk to the tree, chop it down, wait for the tree to fall (described by the above example), strip the branches and leaves, drag the log back to the house. Using this, we can determine how long it takes for a tree to be cut down, and given a time for a tree to mature and a set of functions for the woodcutter to plant one, an even more high level state can be described: what the population of surrounding trees is, along with number of logs the woodcutter has.
