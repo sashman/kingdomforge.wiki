@@ -42,6 +42,8 @@ To expand this idea, the backgrounded functions can be applied in a hierarchy to
 
 It is most natural for the human controller players to interact using natural speech. This leads to a very flexible way of interaction. If this can be applied to NPC interaction replace hardcoded dialog options, this can lead to a very intricate way to extract information out of NPC as well as giving the NPC a more natural, more human player-like look.
 
-...
+If the player's interaction with NPCs will require chat messages, the game screen suddenly become very prone to heavy cluttering. The play will need a interaction function available to engage into a conversation where all other chat messages will be filtered out.
+
+The mechanism of parsing out the information the player is trying to communicate to the NPC will have to be done with the aid of a chat bot. The incoming message must be parsed into given data and must generate a response. The held messages must also be parsed for context.
 
 
