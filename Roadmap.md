@@ -51,4 +51,7 @@ It should be possible to set up a separate mini-world populated by one such NPC,
 ###NPC combat training
 
 To break up the monotonous scripted combat, the NPC fighters can be trained up using genetic programming.
-...
+
+The combat behavior of the NPC can be represented as a tree (or graph), each node representing actions such as move, attack, etc. The fitness function for such a tree can be either distance to the enemy (for just trying reach the enemy), the health left of the enemy (the less the better) or own health left when put up against a simple scripted enemy.
+
+It should be possible to set up a separate mini-world populated by one such NPC, where testing can take place.
