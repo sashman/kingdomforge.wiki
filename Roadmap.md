@@ -51,4 +51,4 @@ It should be possible to set up a separate mini-world populated by one such NPC,
 ###NPC combat training
 
 To break up the monotonous scripted combat, the NPC fighters can be trained up using genetic programming.
-
+...
