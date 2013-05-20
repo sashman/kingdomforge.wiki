@@ -10,7 +10,7 @@ _The current map generator is able to produce more tile types than the client si
 
 * Investigate continuous map loading.
 
-_As the character moves, the actual sprite should stay in place (or have a bit of free-playing space, see [this](http://bostongamejams.com/akihabara-tutorials/akihabara-tutorial-part-4-scrolling-map/)) an the map will pan around. This will involve being able to render four sub-maps at the same time and have the character tranverse them with ease._
+_As the character moves, the actual sprite should stay in place (or have a bit of free-playing space), and the map will pan around. This will involve being able to render multiple sub-maps at the same time and have the character traverse them with smoothly._
 
 * Expand settlement generation.
 
