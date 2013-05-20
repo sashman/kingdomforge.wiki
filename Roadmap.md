@@ -54,6 +54,8 @@ It should be possible to set up a separate mini-world populated by one such NPC,
 
 ###City and Village generation
 
-The generation of settlements should be expanded into growing the ones located at favorable spots into major cities and spawning village settlement around them.
+The generation of settlements should be expanded into growing the ones located at favorable spots into major cities and spawning village settlement around them. This should be done in a step by step procedural manner, a like growing a forest. The settlement should start with a single building and depending on the surrounding environment, it should evolve with each given time step.
+
+This presents difficulty when a player is present nearby. This then should take advantage of the the foregrounding and backgrounding. A backgrounded settlement should develop incrementally and change itself on each evolution event, while a foregrounded settlement should show the inhabitants building and developing it to the next step and only change once all the changes are in place.
 
 Miscellaneous settlements/structures should be generated across the world, such as castle fortresses and camps.
