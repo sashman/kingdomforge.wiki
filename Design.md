@@ -38,12 +38,11 @@ The initial design of the back end should be as follows:
 * The server should have a unified logging system, most likely stored in a database as opposed to a raw file.
 
 Useful links for research:
-* [Networking using javascript] (http://buildnewgames.com/real-time-multiplayer/)
+* [Networking using javascript] (http://buildnewgames.com/real-time-multiplayer/) - _This includes a good example of an authoritative server._
 * [Communication between nodejs <-> C++] (http://www.slideshare.net/nsm.nikhil/writing-native-bindings-to-nodejs-in-c) [More examples] (https://www.cloudkick.com/blog/2010/aug/23/writing-nodejs-native-extensions/) - _Note: the alternative would be to have the two processes communicating via TCP sockets_
 
 
 ### User database
 
 This will be a database for users to authenticate against. Good candidate would be a ruby on rails instance.
-
 
