@@ -42,3 +42,8 @@ Useful links for research:
 * [Communication between nodejs <-> C++] (http://www.slideshare.net/nsm.nikhil/writing-native-bindings-to-nodejs-in-c) [More examples] (https://www.cloudkick.com/blog/2010/aug/23/writing-nodejs-native-extensions/) - _Note: the alternative would be to have the two processes communicating via TCP sockets_
 
 
+### User database
+
+This will be a database for users to authenticate against. Good candidate would be a ruby on rails instance.
+
+
