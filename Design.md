@@ -1,10 +1,18 @@
-## What we have so far 
+## Game
+
+### Inspirations
+
+
+
+
+## Software architecture
+### What we have so far 
 
 * [Web client](https://github.com/sashman/kingdomforge/tree/crafty): See files in src directory
 * [Nodejs web server](https://github.com/sashman/kingdomforge/tree/crafty): See app.js file
 * [Stand alone terrain_generator module] (https://github.com/sashman/terrain_generator)
 
-## Goal
+### Goal
 
 The aim is to have 2 distinct use applications:
 
@@ -16,7 +24,7 @@ And at least one managed service:
 * Database of users
 * Web front end allowing to create accounts
 
-### User applications
+#### User applications
 
 The game web client should be available for the clients to access at all time. The initial phase of the server is to only have one instance running on our own physical machine, later the server should be available for download.
 
@@ -24,7 +32,7 @@ The game web client should be available for the clients to access at all time. T
 
 Most of the underlying architecture for the game client is already in place. However it might still change to accommodate the server development.
 
-#### Server
+##### Server
 
 The initial design of the back end should be as follows:
 
@@ -42,7 +50,7 @@ Useful links for research:
 * [Communication between nodejs <-> C++] (http://www.slideshare.net/nsm.nikhil/writing-native-bindings-to-nodejs-in-c) [More examples] (https://www.cloudkick.com/blog/2010/aug/23/writing-nodejs-native-extensions/) - _Note: the alternative would be to have the two processes communicating via TCP sockets_
 
 
-### User database
+#### User database
 
 This will be a database for users to authenticate against. Good candidate would be a ruby on rails instance.
 
