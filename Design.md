@@ -5,7 +5,7 @@
 * Graphically inspired by Legend of [Zelda: Link to the Past](http://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past)
 * Procedurally generated open world, alike [Minecraft] (http://en.wikipedia.org/wiki/Minecraft) and [Terraria] (http://en.wikipedia.org/wiki/Terraria), but mostly [DwarfFortress] (http://en.wikipedia.org/wiki/Dwarf_fortress)
 * Procedurally generated settlements, mainly DwarfFortress, but I'm not sure if there is a game that creates them to this extent
-* Combat system: simple on the outside, _like Legend of Zelda_, complex under the hood, _like Dark Souls_.
+* Combat system: simple on the outside, _like Legend of Zelda_, complex under the hood, _like [Dark Souls] (http://en.wikipedia.org/wiki/Dark_souls)_.
 * Procedurally generated populations, generated as a tree (or a forest of trees), so should be able to trace back to a common ancestor
 * Using the population, generate quests based on the **quest givers needs**, example being: _A lumber jack would give u money to collect wood for him_
 * Generate a destiny multi-part quest for each human player, this should take in account the pacing and monitor the players involvement in the quest, hence adjust it accordingly.
