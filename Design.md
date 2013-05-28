@@ -7,7 +7,7 @@
 * Procedurally generated settlements, mainly DwarfFortress, but I'm not sure if there is a game that creates them to this extent
 * Combat system: simple on the outside, _like Legend of Zelda_, complex under the hood, _like [Dark Souls] (http://en.wikipedia.org/wiki/Dark_souls)_.
 * Procedurally generated populations, generated as a tree (or a forest of trees), so should be able to trace back to a common ancestor
-* Using the population, generate quests based on the **quest givers needs**, example being: _A lumber jack would give u money to collect wood for him_
+* Using the population, generate quests based on the **quest givers needs**, example being: _A lumber jack would give you money to collect wood for him_
 * Generate a destiny multi-part quest for each human player, this should take in account the pacing and monitor the players involvement in the quest, hence adjust it accordingly.
 * Alike in [Mount & Blade] (http://en.wikipedia.org/wiki/Mount_%26_Blade) games, you should be free to join factions or create your own one if you wish.
 * Start off with two nations/major factions, stylistically resembling [medieval western and eastern Europe] (http://s3.amazonaws.com/criterion-production/stills/10247/Nevsky.jpg?1328128299). 
