@@ -2,7 +2,9 @@
 
 ### Inspirations
 
-
+* Graphically inspired by Legend of [Zelda: Link to the Past](http://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past)
+* Open procedural generated world, a like Minecraft and Terraria
+* 
 
 
 ## Software architecture
@@ -53,4 +55,3 @@ Useful links for research:
 #### User database
 
 This will be a database for users to authenticate against. Good candidate would be a ruby on rails instance.
-
