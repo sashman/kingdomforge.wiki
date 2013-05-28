@@ -1,11 +1,20 @@
 ## Game
 
-### Inspirations
+### Inspirations/Aspirations
 
 * Graphically inspired by Legend of [Zelda: Link to the Past](http://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past)
-* Open procedural generated world, a like Minecraft and Terraria
-* 
-
+* Procedurally generated open world, alike Minecraft and Terraria, but mostly DwarfFortress
+* Procedurally generated settlements, mainly DwarfFortress, but I'm not sure if there is a game that creates them to this extent
+* Combat system: simple on the outside, _like Legend of Zelda_, complex under the hood, _like Dark Souls_.
+* Procedurally generated populations, generated as a tree (or a forest of trees), so should be able to trace back to a common ancestor
+* Using the population, generate quests based on the **quest givers needs**, example being: _A lumber jack would give u money to collect wood for him_
+* Generate a destiny multi-part quest for each human player, this should take in account the pacing and monitor the players involvement in the quest, hence adjust it accordingly.
+* Alike in [Mount & Blade] (http://en.wikipedia.org/wiki/Mount_%26_Blade) games, you should be free to join factions or create your own one if you wish.
+* Start off with two nations/major factions, stylistically resembling [medieval western and eastern Europe] (http://s3.amazonaws.com/criterion-production/stills/10247/Nevsky.jpg?1328128299). 
+* Each major faction should have a state religion, minor religions should be procedurally generated.
+* Religions should be defined in game and *make the player believe* that faith is rewarding. There is a lot of room for experimentation here.
+* Generated dungeons/fortresses/temples should be scattered around to give the player something to explore outside of the settlements and get loot from.
+* [Weird shit] (http://www.youtube.com/watch?v=0O6-1sp6yvM) should happen when players go inside ;). The weird shit could carry on to the outside world.
 
 ## Software architecture
 ### What we have so far 
