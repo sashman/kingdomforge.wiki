@@ -75,4 +75,4 @@ _Protocol for multiplayer communication_
 * **onhostgame**
  * command: s
  * subcommand: h
- * datat: <time>
+ * data: _time_
