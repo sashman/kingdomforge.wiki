@@ -69,3 +69,10 @@ This will be a database for users to authenticate against. Good candidate would 
 ### Network protocol
 
 _Protocol for multiplayer communication_
+
+#### Messages:
+
+* **onhostgame**
+ * command: s
+ * subcommand: h
+ * datat: <time>
