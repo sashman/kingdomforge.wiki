@@ -64,3 +64,8 @@ Useful links for research:
 #### User database
 
 This will be a database for users to authenticate against. Good candidate would be a ruby on rails instance.
+
+
+### Network protocol
+
+_Protocol for multiplayer communication_
