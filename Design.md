@@ -72,7 +72,15 @@ _Protocol for multiplayer communication_
 
 #### Server side pseudo code
 
-##### Update loop
+##### Init
+
+* Set up players
+* Set up time
+* Start time loop
+* Start physics loop
+* Clear last state
+
+##### Update loop (subject to delays)
 
 * Set time
 * Save last state
@@ -80,7 +88,7 @@ _Protocol for multiplayer communication_
   * Save player inputs
 * Send snapshots to players
 
-##### Physics update loop
+##### Physics update loop (happens at fixed frequency)
 
 * Handle player
 * Process player input
@@ -92,6 +100,7 @@ _Protocol for multiplayer communication_
 
 #### Client side pseudo code
 
+##### Init
 
 #### Messages:
 
