@@ -102,6 +102,21 @@ _Protocol for multiplayer communication_
 
 ##### Init
 
+* Set up players
+* Set up prediction entities for players
+* Set up time
+* Start physics loop
+* Set up server update buffer
+* Start ping timer
+
+##### Update loop (subject to delays)86
+
+* Handle input (build up input buffer)
+* Send input buffer
+* process net updates
+  * get current time
+  * find oldest update in server update server
+
 #### Messages:
 
 * **onhostgame**
