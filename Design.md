@@ -85,8 +85,8 @@ _Protocol for multiplayer communication_
 * Handle player
 * Process player input
   * for each input in buffer
-    * LERP together
-    * get new direction
+      * LERP together
+      * get new direction
   * add to player's current vector to get new direction
   * clear input buffer
 
