@@ -90,7 +90,7 @@ _Protocol for multiplayer communication_
   * add to player's current vector to get new direction
   * clear input buffer
 
-
+#### Client side pseudo code
 
 
 #### Messages:
