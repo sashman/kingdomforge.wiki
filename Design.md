@@ -70,6 +70,29 @@ This will be a database for users to authenticate against. Good candidate would 
 
 _Protocol for multiplayer communication_
 
+#### Server side pseudo code
+
+##### Update loop
+
+* Set time
+* Save last state
+  * Save player positions
+  * Save player inputs
+* Send snapshots to players
+
+##### Physics update loop
+
+* Handle player
+* Process player input
+  * for each input in buffer
+    * LERP together
+    * get new direction
+  * add to player's current vector to get new direction
+  * clear input buffer
+
+
+
+
 #### Messages:
 
 * **onhostgame**
