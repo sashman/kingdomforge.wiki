@@ -115,7 +115,22 @@ _Protocol for multiplayer communication_
 * Send input buffer
 * process net updates
   * get current time
-  * find oldest update in server update server
+  * find oldest update in server update server, this update has to be closest to our current time
+  * if none found, use servers lastest server update
+  * keep a target (next state) and a previous (last state)
+  * work out difference between target time and current time (diff)
+  * work out difference between target time and previous time (max)
+  * calc a time_point = diff/max
+  * FOR ALL PLAYERS
+  * get latest server pos for all players
+  * get target and previous pos'es for all players
+  * save the latest server position
+  * vLERP between prev and target using time_point
+  * if client smoothing
+      * vLERP between the current player's pos and predictions entity's pos
+      * use client physics time * a smoothing coefficient for this
+  * else set the player's pos to prediction entity's pos
+
 
 #### Messages:
 
