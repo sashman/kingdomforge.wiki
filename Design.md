@@ -70,6 +70,8 @@ This will be a database for users to authenticate against. Good candidate would 
 
 _Protocol for multiplayer communication_
 
+_Based on [realtime-multiplayer-in-html5 example](https://github.com/underscorediscovery/realtime-multiplayer-in-html5/blob/master/game.core.js)_
+
 #### Server side pseudo code
 
 ##### Init
