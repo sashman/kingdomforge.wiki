@@ -109,7 +109,7 @@ _Protocol for multiplayer communication_
 * Set up server update buffer
 * Start ping timer
 
-##### Update loop (subject to delays)86
+##### Update loop (subject to delays)
 
 * Handle input (build up input buffer)
 * Send input buffer
@@ -130,6 +130,8 @@ _Protocol for multiplayer communication_
       * vLERP between the current player's pos and predictions entity's pos
       * use client physics time * a smoothing coefficient for this
   * else set the player's pos to prediction entity's pos
+  * if not using client prediction
+      * apply above calculations for self player
 
 
 #### Messages:
