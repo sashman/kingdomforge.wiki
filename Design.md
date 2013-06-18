@@ -132,6 +132,9 @@ _Protocol for multiplayer communication_
   * else set the player's pos to prediction entity's pos
   * if not using client prediction
       * apply above calculations for self player
+  * else
+      * set self player pos to pos in current state
+
 
 
 #### Messages:
