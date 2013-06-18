@@ -135,7 +135,10 @@ _Protocol for multiplayer communication_
   * else
       * set self player pos to pos in current state
 
+##### Physics update loop (happens at fixed frequency)
 
+* if using client prediction
+  * vADD all vectors in the local inputbuffer to self player's pos
 
 #### Messages:
 
