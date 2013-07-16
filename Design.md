@@ -142,6 +142,12 @@ _Based on [realtime-multiplayer-in-html5 example](https://github.com/underscored
 * if using client prediction
   * vADD all vectors in the local inputbuffer to self player's pos
 
+##### Server handler for messages
+
+* "i" message for the input handler
+* "p" echo the ping message back to all clients
+* "l" set fake lag to give lag value
+
 #### Messages:
 
 * **onhostgame**
