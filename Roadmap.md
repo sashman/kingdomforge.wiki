@@ -2,14 +2,6 @@
 
 ##Short term goals
 
-These are features that are being worked on either right now, or are planned to be implemented next.
-
-* Map assets.
-
-_The current map generator is able to produce more tile types than the client side is able to render. This would involve creating more terrain sprites and editing the output of the [terrain_generator](https://github.com/sashman/terrain_generator)._
-
-* Investigate continuous map loading.
-
 _As the character moves, the actual sprite should stay in place (or have a bit of free-playing space), and the map will pan around. This will involve being able to render multiple sub-maps at the same time and have the character traverse them with smoothly._
 
 * Expand settlement generation.
